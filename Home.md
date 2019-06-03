@@ -9,4 +9,6 @@
 
 ## Using PEPPER
 
+1. [[What does PEPPER do?]]
+1. [[Customisation]]
 1. [[Projects]]
