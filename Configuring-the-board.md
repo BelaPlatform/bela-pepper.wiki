@@ -16,7 +16,7 @@ In the default configuration the 8 pots act as attenuators for the 8 CV-in socke
 
 When powered from 12V via the Eurorack connector, adding a Zener diode and a resistor allows to have the full voltage range available via the potentiometer input when no external jack is connected.
 
-In order to use Bela's DC coupled audio output, you have to install a 1x4 socket header on J10 on your cape (see here), otherwise you can use the headphones output.
+In order to use Bela's DC coupled audio output, you have to install a 1x4 socket header on J10 on your cape (see [here]()), otherwise you can use the headphones output.
 
 Pepper's default configuration uses a 10-segment LED bar connected to Bela's digital outputs. This is great to visualize sequencer steps, levels and much more. Optionally this can be replaced by an array of 10 DIP switches. As the digital outputs can be repurposed as inputs in software, this would then act as 10 discrete digital controls into Bela. It is even possible to use as half and half, with 5 LEDs and 5 DIP switches.
 
