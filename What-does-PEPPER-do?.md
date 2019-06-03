@@ -11,23 +11,15 @@ Once assembled, PEPPER will add all of this in your modular set-up:
 - I/O (1/8" jacks):
   - 2 audio in (AC-coupled, 10V pk-to-pk, 44.1kHz, 16bit)
   - 2 audio out (DC-coupled, 1.8V pk-to-pk, 0.4V offset, 44.1kHz, 16bit)
+  - 8x CV in (with pots attenuating, 16bit, 10V safe). Optionally, up to 4x of the CV in sockets can be swapped for trigger ins, leaving the pots connected directly to Bela's analog inputs.
+  - 8x CV out (16bit, 0-5V)
 
-8x CV in (with pots attenuating, 16bit, 10V safe). Optionally, up to 4x of the CV in sockets can be swapped for trigger ins, leaving the pots connected directly to Bela's analog inputs.
+- Interface:
+  - 8x pots (attenuation of CV in)
+  - 2x buttons
+  - 10x LED output
 
-8x CV out (16bit, 0-5V)
-
-Interface:
-
-8x pots (attenuation of CV in)
-
-2x buttons
-
-10x LED output
-
-Bela processor (Bela Starter Kit sold separately):
-
-1 GHz ARM Cortex-A8
-
-512Mb RAM
-
-Sub-millisecond round-trip latency
+- Bela processor (Bela Starter Kit sold separately):
+  - 1 GHz ARM Cortex-A8
+  - 512Mb RAM
+  - Sub-millisecond round-trip latency
