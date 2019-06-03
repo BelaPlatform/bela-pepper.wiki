@@ -4,6 +4,7 @@
 1. [[Bill of Materials]]
 1. [[Building the Module]]
 1. [[Attaching the Bela board]]
+1. [[Configuring the board]]
 1. [[PCB Versions]]
 1. [[Schematics and PCB]]
 
