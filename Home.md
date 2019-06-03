@@ -1,11 +1,11 @@
 
 ## Building PEPPER
 
-- Bill of Materials
-- Building the Module
-- Attaching Bela board
-- PCB Versions
-- Schematics and PCB
+1. [[Bill of Materials]]
+1. [[Building the Module]]
+1. [[Attaching Bela board]]
+1. [[PCB Versions]]
+1. [[Schematics and PCB]]
 
 ## Using PEPPER
 
