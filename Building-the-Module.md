@@ -14,15 +14,17 @@
 
 [PHOTO]
 
-4. add potentiometers, checking for alignment with faceplate
+4. add potentiometers, checking for alignment with faceplate. Cut lugs on the top of the pot if necessary.
 
 [PHOTO]
 
-5. add buttons, how do make sure they're the right height?
+5. add LED bar graph, how do make sure it's the right height? Height of two layers of protoboard or just when the pins are showing 1mm through the PCB. Ensure it's straight. Printed side of the LED Bar Graph should be pointed towards the bottom of the board. The clear side should face the top of the board.
 
 [PHOTO]
 
-6. add LED bar graph, how do make sure it's the right height?
+6. add buttons, how do make sure they're the right height?
+
+Flat edge of the plastic casing of the button should face the resistor on the left hand side.
 
 [PHOTO]
 
