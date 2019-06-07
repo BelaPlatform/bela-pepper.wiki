@@ -2,6 +2,8 @@
 
 [PHOTO of panel and front and back of PCB]
 
+Before beginning read the [[notes on choosing resistor values]].
+
 1. add resistors and capacitors
 
 [PHOTO]
