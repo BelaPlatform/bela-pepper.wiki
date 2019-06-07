@@ -4,7 +4,7 @@ If you would like to breakout the USB device and host to a front panel then we r
 - [USB host to panel mount](https://www.amazon.co.uk/gp/product/B0718T9L2F/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
 - [USB device to panel mount](https://www.amazon.co.uk/gp/product/B01GDN99L8/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)
 
-The resistor values provided below have been chosen to scale a 0-10V CV input to the full range of the analog inputs on Bela (0-4.09V). For the best results we recommend measuring the resistance of resistors R1, R3, R5, R12, R17, R19, R21, R23 and the 8 pots to ensure that each pair are matched. See [[notes on chosing resistor values]] for more information.
+The resistor values provided below have been chosen to scale a 0-10V CV input to the full range of the analog inputs on Bela (0-4.09V). For the best results we recommend measuring the resistance of resistors R1, R3, R5, R12, R17, R19, R21, R23 and the 8 pots to ensure that each pair are matched. See [[notes on choosing resistor values]] for more information.
 
 | NAME                                                        | QUANTITY | VALUE | PACKAGE                                                             | LINK                                                                                                      | RS COMPONENTS                                             | MOUSER            |
 |-------------------------------------------------------------|----------|-------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|-------------------|
