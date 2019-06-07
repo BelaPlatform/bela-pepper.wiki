@@ -1,5 +1,7 @@
-The resistor values that we have suggested have been chosen to deal with 0-10V range CV input and scale it to the 0-4.09V input range of the analog input on Bela with the potentiometer acting as a attenuator of that signal.
+The resistor values that we have suggested have been chosen to deal with 0-10V range CV input (although safe for -12V - +12V) and scale it to the 0-4.09V input range of the analog input on Bela with the potentiometer acting as a attenuator of that signal.
 
 - the values of resistor we have provided do a fine job of giving you the major part of the range of the analog inputs. Due to varying tolerances in components there may be a 5% give or take of range that is not utilised (either through clipping or through the input not reaching the full range).
 
-- if you want to use the full range of the analog input we recommend measuring the resistance of each component (potentiometer and relative resistor in the voltage divider namely R1, R3, R5, R12, R17, R19, R21, R23). You should try to match the actual value of the pot and resistor as best as possible according to the voltage divider equation: 
+- if you want to use the full range of the analog input we recommend measuring the resistance of each component (potentiometer and relative resistor in the voltage divider namely R1, R3, R5, R12, R17, R19, R21, R23). You should try to match the actual value of the pot and resistor as best as possible according to the voltage divider equation aiming for 4.09V as an output when 10V is passed through the divider and treating the potentiometer as R2: 
+
+- if you would like to deal with another range of voltages by default then you can experiment with the values of these resistors.
