@@ -1,6 +1,8 @@
 # Populating the boards
 
-[1-panel-and-pcb.jpg]
+![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.jpg)
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/Building_projects.png)
 
 Before beginning read the [[notes on choosing resistor values]].
 
