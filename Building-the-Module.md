@@ -2,11 +2,6 @@
 
 ![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.JPG)
 
-<<<<<<< HEAD
-=======
-![Bela](https://github.com/BelaPlatform/pepper-hardware/wiki/Images/1-panel-and-pcb.JPG)
-
->>>>>>> eb59c52cc6b47447a2d636540b90f56e4831660e
 Before beginning read the [[notes on choosing resistor values]].
 
 1. add resistors R26-R35 for the LED Bargraoh
