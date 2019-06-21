@@ -1,0 +1,1 @@
+If you received a prototype PCB from us at SuperBooth 2019 get in touch at info@bela.io as there was a slight design change that means that the faceplate will not fit with that revision of PCB.
