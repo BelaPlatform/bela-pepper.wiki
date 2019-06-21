@@ -1,8 +1,8 @@
 # Populating the boards
 
-![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.jpg)
+![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.JPG)
 
-![Bela](https://github.com/BelaPlatform/pepper-hardware/wiki/Images/1-panel-and-pcb.jpg)
+![Bela](https://github.com/BelaPlatform/pepper-hardware/wiki/Images/1-panel-and-pcb.JPG)
 
 Before beginning read the [[notes on choosing resistor values]].
 
