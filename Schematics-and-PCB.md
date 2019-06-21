@@ -1,0 +1,1 @@
+![schematics](Images/pepper-schematic.pdf)
