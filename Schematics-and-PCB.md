@@ -1,3 +1,5 @@
-![schematics](Images/pepper-schematic.pdf)
+![schematics](Images/pepper-schematic.jpg)
 
-![Schematics](https://github.com/BelaPlatform/pepper-hardware/wiki/Images/pepper-schematic.pdf)
+![top](Images/pepper-top.jpg)
+
+![bottom](Images/pepper-bottom.jpg)
