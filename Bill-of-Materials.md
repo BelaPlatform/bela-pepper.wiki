@@ -6,6 +6,9 @@ If you would like to breakout the USB device and host to a front panel then we r
 
 The resistor values provided below have been chosen to scale a 0-10V CV input to the full range of the analog inputs on Bela (0-4.09V). For the best results we recommend measuring the resistance of resistors R1, R3, R5, R12, R17, R19, R21, R23 and the 8 pots to ensure that each pair are matched. See [[notes on choosing resistor values]] for more information.
 
+A Mouser project with all the components aside from the USB cables and Thonkicon Mono plugs can be found here: [https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
+
+
 | NAME                                                                | QUANTITY | VALUE             | PACKAGE                                                             | LINK                                                                                                      | RS COMPONENTS                                             | MOUSER            |
 |---------------------------------------------------------------------|----------|-------------------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|-------------------|
 | POT1, POT2, POT3, POT4, POT5, POT6, POT7, POT8                      | 8        | 50k               | Alpha 9mm Pots – Vertical D-Shaft                                   | https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/                                                       | https://uk.rs-online.com/web/p/potentiometers/7293414/    |                   |
