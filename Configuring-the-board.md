@@ -12,6 +12,8 @@ The first jumpers from the top set whether the board is powered from 12v from th
 
 The second jumpers from the top decide which voltage source goes to the potentiometers when nothing is plugged into them i.e. the normalised voltage for the pots. When powering off the Eurorack 12V supply (recommended) this should be set to "10V to pots from rack" which will give you the full range at the analog input of Bela. If running from USB power alone then this should be set to "3V3 to pots". In this case you will need to multiply the reading by 3 in software to receive the full range from the pots.
 
+![1-panel-and-pcb.jpg](Images/jumpers-1.JPG)
+
 ## Customisation of inputs
 
 In the default configuration the 8 pots act as attenuators for the 8 CV-in sockets before they are connected to Bela's analog inputs. These can optionally be re-configured so that up to 4 of the CV-in sockets are repurposed as trigger inputs, connected to Bela's digital inputs, while the corresponding pots are still controlling Bela's analog inputs. 
@@ -22,3 +24,4 @@ Below this set of 4 pairs of jumpers there is also the I2C connections of Bela b
 
 Pepper's default configuration uses a 10-segment LED bar connected to Bela's digital outputs. This is great to visualise sequencer steps, levels and much more. Optionally this can be replaced by an array of 10 DIP switches. As the digital outputs can be repurposed as inputs in software, this would then act as 10 discrete digital controls into Bela. It is even possible to use as half and half, with 5 LEDs and 5 DIP switches.
 
+![1-panel-and-pcb.jpg](Images/jumpers-2.jpg)
