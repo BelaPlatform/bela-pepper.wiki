@@ -1,6 +1,6 @@
 # Populating the boards
 
-![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.JPG)
+![End result](Images/pepper-front-components.jpg)
 
 Before beginning read the [[notes on choosing resistor values]].
 
