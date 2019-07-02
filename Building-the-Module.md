@@ -12,11 +12,16 @@ Before beginning read the [[notes on choosing resistor values]].
 
 ![3-resistors-VD.JPG](Images/3-resistors-VD.JPG)
 
-3. add R11, R13, R14, R15 for the digital part of the voltage dividers.
+3. add resistors R36 - R43 for the analog outputs.
 
 ![4-resistors-AOUT.JPG](Images/4-resistors-AOUT.JPG)
 
-4. add the rest of the resistors for the audio input and output, button and optionally for the regulator.
+4. add the rest of the resistors
+  - for audio input R14, R20 (82K) and R18, R22 (15K)
+  - for audio output R24, R25 (1K)
+  - for the regulator R10 (1K)
+  - for the buttons R7, R8 (10K)
+  - for the digital part of the voltage dividers R11, R13, R14, R15 (33K)
 
 ![5-resistors-THEREST.JPG](Images/5-resistors-THEREST.JPG)
 
