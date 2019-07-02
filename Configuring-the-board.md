@@ -14,11 +14,11 @@ The second jumpers from the top decide which voltage source goes to the potentio
 
 ## Customisation of inputs
 
-In the default configuration the 8 pots act as attenuators for the 8 CV-in sockets before they are connected to Bela's analog inputs. These can optionally be re-configured so that up to 4 of the CV-in sockets are repurposed as trigger inputs, connected to Bela's digital inputs, while the corresponding pots are still controlling Bela's analog inputs. This is selected through jumpers on the back of the PCB.
+In the default configuration the 8 pots act as attenuators for the 8 CV-in sockets before they are connected to Bela's analog inputs. These can optionally be re-configured so that up to 4 of the CV-in sockets are repurposed as trigger inputs, connected to Bela's digital inputs, while the corresponding pots are still controlling Bela's analog inputs. 
 
-When powered from 12V via the Eurorack connector, adding a Zener diode and a resistor allows to have the full voltage range available via the potentiometer input when no external jack is connected.
+This is selected through jumpers on the back of the PCB where each input can set to either "digital" for trigger inputs or "analog" for CV input.
 
-In order to use Bela's DC coupled audio output, you have to install a 1x4 socket header on J10 on your cape (see [here](https://github.com/BelaPlatform/Bela/wiki/Hardware-explained)), otherwise you can use the headphones output.
+Below this set of 4 pairs of jumpers there is also the I2C connections of Bela broken out to make it easy to connect additional hardware to the board.
 
-Pepper's default configuration uses a 10-segment LED bar connected to Bela's digital outputs. This is great to visualize sequencer steps, levels and much more. Optionally this can be replaced by an array of 10 DIP switches. As the digital outputs can be repurposed as inputs in software, this would then act as 10 discrete digital controls into Bela. It is even possible to use as half and half, with 5 LEDs and 5 DIP switches.
+Pepper's default configuration uses a 10-segment LED bar connected to Bela's digital outputs. This is great to visualise sequencer steps, levels and much more. Optionally this can be replaced by an array of 10 DIP switches. As the digital outputs can be repurposed as inputs in software, this would then act as 10 discrete digital controls into Bela. It is even possible to use as half and half, with 5 LEDs and 5 DIP switches.
 
