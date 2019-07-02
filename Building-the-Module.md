@@ -25,40 +25,42 @@ Before beginning read the [[notes on choosing resistor values]].
 
 ![5-resistors-THEREST.JPG](Images/5-resistors-THEREST.JPG)
 
-5. add the capacitors (
+5. add the 150pF capacitors
 
 ![6-capacitors.JPG](Images/6-capacitors.JPG)
 
-6. add pins to the other side of the board and ensure they're straight otherwise you'll have problems getting the Bela board to fit on top.
+6. attach the male and female headers to the board as shown in the image below. It's important that these are attached at a right angle to the board otherwise you'll have problems getting the Bela board to fit on top.
+
+  - Tip 1 - use a breadboard to hold the pins upright and place the board on top to solder
+  - Tip 2 – for single row headers, solder a single pin, and then use your fingers to position the header correctly while heating the soldered pin with the iron.
 
 ![7-pins.JPG](Images/7-pins.JPG)
 
-7. add the female pin header for the audio input
-
 ![8-female.JPG](Images/8-female.JPG)
 
-8. add sockets, checkinh alignment with faceplate before soldering
+7. attach the 3.5m sockets. Before soldering place the faceplate over the sockets to ensure correct alignment and height once the module is complete and the faceplate has been added.
 
 ![9-sockets.JPG](Images/9-sockets.JPG)
 
-9. add LED bar graph. Height of two layers of protoboard or just when the pins are showing 1mm through the PCB. Ensure it's straight. Printed side of the LED Bar Graph should be pointed towards the bottom of the board. The clear side should face the top of the board.
+8. attach the two buttons. Make sure these fit flush to the PCB to avoid any alignment issues when fitting the faceplate. The flat edge of the plastic casting should face to the left when you look at it as show in the picture below.
+
+![12-buttons.JPG](Images/12-buttons.JPG)
+
+9. attach the 8 50K potentiometers. Before soldering in side supports check alignment with the faceplate. Cut lugs on the top of the pot if necessary.
+
+![13-potentiometers.JPG](Images/13-potentiometers.JPG)
+
+10. attach the regulator, zener diode, flyback diode and two capacitors (photo to be updated).
+
+![15-regulator-zener.JPG](Images/15-regulator-zener.JPG)
+
+11. attach the LED bar graph. To ensure this fits flush with the faceplate insert the component and then attach the faceplate. Tighten a few of the pots and let the LED bar graph fall into place against the faceplate. You should now be able to solder this part with it flush to the back of the faceplate (photos to be updated).
 
 ![10-LED-bargraph.JPG](Images/10-LED-bargraph.JPG)
 
 ![11-LED-bargraph.JPG](Images/11-LED-bargraph.JPG)
 
-10. add buttons fitting against the pcb. Flat edge of the plastic casing of the button should face the resistor on the left hand side.
-
-![12-buttons.JPG](Images/12-buttons.JPG)
-
-11. add potentiometers, checking for alignment with faceplate. Cut lugs on the top of the pot if necessary.
-
-![13-potentiometers.JPG](Images/13-potentiometers.JPG)
-
-12. add the female header for the line output to the Bela cape.
+12. add the female header to the line output to the Bela cape.
 
 ![14-bela-header.JPG](Images/14-bela-header.JPG)
 
-13. OPTIONAL, add Regulator, zener diode and Eurorack power pins. Plus two capacitors and flyback diode (photo to be updated with final rev PCB)
-
-![15-regulator-zener.JPG](Images/15-regulator-zener.JPG)
