@@ -1,3 +1,5 @@
+A Mouser project with all the components aside from the USB cables and Thonkicon Mono plugs can be found here: [https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
+
 All the parts are straightforward to source once you have the Eurorack specific sockets which are available from [Thonk](https://www.thonk.co.uk/shop/thonkiconn/). The Bela board can be sourced from [[https://shop.bela.io/bela/starter-kit]].
 
 If you would like to breakout the USB device and host to a front panel then we recommend the following type of USB right angle to panel mount breakouts:
@@ -5,8 +7,6 @@ If you would like to breakout the USB device and host to a front panel then we r
 - [USB device to panel mount](https://www.amazon.co.uk/gp/product/B01GDN99L8/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)
 
 The resistor values provided below have been chosen to scale a 0-10V CV input to the full range of the analog inputs on Bela (0-4.09V). For the best results we recommend measuring the resistance of resistors R1, R3, R5, R12, R17, R19, R21, R23 and the 8 pots to ensure that each pair are matched. See [[notes on choosing resistor values]] for more information.
-
-A Mouser project with all the components aside from the USB cables and Thonkicon Mono plugs can be found here: [https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
 
 
 | NAME                                                                | QUANTITY | VALUE             | PACKAGE                                                             | LINK                                                                                                      | RS COMPONENTS                                             | MOUSER            |
