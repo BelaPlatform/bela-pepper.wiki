@@ -2,6 +2,8 @@
 
 PEPPER is a DIY solution for integrating your Bela board with modular and Eurorack synths.
 
+![Finished Pepper](Images/pepper-money-shot.jpg)
+
 PEPPER is a custom-designed, bare PCB that comes with a list of common through-hole components for you to source, and instructions for putting it together. Attach PEPPER to your [Bela board](https://shop.bela.io/bela/starter-kit) and you can start prototyping and experimenting with Bela and your modular synths.
 
 Once assembled, PEPPER will add all of this in your modular set-up:
