@@ -4,7 +4,13 @@ There are a number of jumpers that can be set on the back of Pepper which will c
 
 To keep Pepper flexible, we have designed it so it can run off many different power supplies:
 
-For best results Pepper should be connected to a Eurorack 12V power rail via a ribbon cable. This will allow for the full-scale range from the pots and requires the 5V regulator to be installed.
+* For best results Pepper should be connected to a Eurorack 12V power rail via a ribbon cable. This will allow for the full-scale range from the pots and requires the 5V regulator to be installed.
+
+* Pepper can also be powered directly off a 5V Eurorack PSU, assuming there are 400mA available on the 5V rail.
+
+* Just like the original Bela board, Pepper can also be powered via USB power, or 5V barrel jack into the Bela board.
+
+Note that the PSU in use does not affect the I/O voltage ranges at the jack sockets, only the full-scale range you will get from the pots when nothing is plugged into the input. If you want to just work with the potentiometer when running off the 5V supply then you will need to multiply the analog inputs by 3.
 
 Note that when the board is powered from the Eurorack rail it is still completely possible to be connected via USB for programming the board.
 
@@ -12,7 +18,7 @@ The first jumpers from the top set whether the board is powered from 12v from th
 
 The second jumpers from the top decide which voltage source goes to the potentiometers when nothing is plugged into them i.e. the normalised voltage for the pots. When powering off the Eurorack 12V supply (recommended) this should be set to "10V to pots from rack" which will give you the full range at the analog input of Bela. If running from USB power alone then this should be set to "3V3 to pots". In this case you will need to multiply the reading by 3 in software to receive the full range from the pots.
 
-![1-panel-and-pcb.jpg](Images/jumpers-1.JPG)
+![1-panel-and-pcb.jpg](Images/jumpers-1.jpg)
 
 ## Customisation of inputs
 

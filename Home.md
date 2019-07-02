@@ -11,5 +11,5 @@
 ## Using Pepper
 
 1. [[What does PEPPER do?]]
-1. [[Customisation]]
+1. [[Technical Notes]]
 1. [[Projects]]
