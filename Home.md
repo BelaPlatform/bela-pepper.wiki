@@ -1,5 +1,7 @@
 # Pepper
 
+![Finished Pepper](Images/pepper-side-money-shot.jpg)
+
 ## Building Pepper
 
 1. [[Bill of Materials]]

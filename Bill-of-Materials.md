@@ -1,3 +1,7 @@
+The Pepper PCB and Faceplate are available here: [https://shop.bela.io/modular/pepper](https://shop.bela.io/modular/pepper) and [https://shop.bela.io/pepper-faceplate](https://shop.bela.io/pepper-faceplate).
+
+![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.JPG)
+
 A Mouser project with all the components aside from the USB cables and Thonkicon Mono plugs can be found here: [https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
 
 All the parts are straightforward to source once you have the Eurorack specific sockets which are available from [Thonk](https://www.thonk.co.uk/shop/thonkiconn/). The Bela board can be sourced from [[https://shop.bela.io/bela/starter-kit]].

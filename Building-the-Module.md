@@ -1,6 +1,6 @@
 # Populating the boards
 
-![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.JPG)
+![End result](Images/pepper-front-components.jpg)
 
 Before beginning read the [[notes on choosing resistor values]].
 
@@ -64,3 +64,4 @@ Before beginning read the [[notes on choosing resistor values]].
 
 ![14-bela-header.JPG](Images/14-bela-header.JPG)
 
+13. attach the Bela board with Beaglebone Black to Pepper PCB. Ensure that all the pins are aligned before doing so and push on slowly so as not to bend any pins.
