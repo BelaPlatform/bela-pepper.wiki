@@ -24,7 +24,7 @@ To keep Pepper flexible, we have designed it so it can run off many different po
 
 * Just like the original Bela board, Pepper can also be powered via USB power, or 5V barrel jack into the Bela board.
 
-Note that the PSU in use does not affect the I/O voltage ranges at the jack sockets, only the full-scale range you will get from the pots when nothing is plugged into the input.
+Note that the PSU in use does not affect the I/O voltage ranges at the jack sockets, only the full-scale range you will get from the pots when nothing is plugged into the input. If you want to just work with the potentiometer when running off the 5V supply then you will need to multiply the analog inputs by 3.
 
 ## Customisation
 
