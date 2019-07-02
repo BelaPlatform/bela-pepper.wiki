@@ -1,4 +1,4 @@
-The resistor values that we have suggested have been chosen to deal with 0-10V range CV input (although safe for -12V - +12V) and scale it to the 0-4.09V input range of the analog input on Bela with the potentiometer acting as a attenuator of that signal.
+The resistor values that we have suggested have been chosen to deal with 0-10V range CV input (although safe for -12V - +12V) and scale it to the 0-4.09V input range of the analog inputs on Bela, with the potentiometers acting as attenuators of the signals.
 
 - the values of resistor we have provided do a fine job of giving you the major part of the range of the analog inputs. Due to varying tolerances in components there may be a 5% give or take of range that is not utilised (either through clipping or through the input not reaching the full range).
 
