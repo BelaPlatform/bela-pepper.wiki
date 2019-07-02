@@ -4,15 +4,15 @@
 
 Before beginning read the [[notes on choosing resistor values]].
 
-1. add resistors R26-R35 for the LED Bargraoh
+1. add resistors R26-R35 (220) for the LED Bargraoh
 
 ![2-resistors-LEDs.JPG](Images/2-resistors-LEDs.JPG)
 
-2. add resistors R1, R3, R5, R12, R17, R19, R21, R23, R2, R4, R6, R9 for the voltage dividers.
+2. add resistors R1, R3, R5, R12, R17, R19, R21, R23, R2, R4, R6, R9 (87K) for the voltage dividers.
 
 ![3-resistors-VD.JPG](Images/3-resistors-VD.JPG)
 
-3. add resistors R36 - R43 for the analog outputs.
+3. add resistors R36 - R43 (680) for the analog outputs.
 
 ![4-resistors-AOUT.JPG](Images/4-resistors-AOUT.JPG)
 
@@ -25,7 +25,7 @@ Before beginning read the [[notes on choosing resistor values]].
 
 ![5-resistors-THEREST.JPG](Images/5-resistors-THEREST.JPG)
 
-5. add the capacitors
+5. add the capacitors (
 
 ![6-capacitors.JPG](Images/6-capacitors.JPG)
 
