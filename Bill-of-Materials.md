@@ -2,9 +2,9 @@ The Pepper PCB and Faceplate are available here: [https://shop.bela.io/modular/p
 
 ![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.JPG)
 
-A Mouser project with all the components aside from the USB cables and Thonkicon Mono plugs can be found here: [https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
+A Mouser project with all the components aside from the [Thonkicon Mono plugs](https://www.thonk.co.uk/shop/thonkiconn/) and USB cables can be found here: [https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
 
-All the parts are straightforward to source once you have the Eurorack specific sockets which are available from [Thonk](https://www.thonk.co.uk/shop/thonkiconn/). The Bela board can be sourced from [[https://shop.bela.io/bela/starter-kit]].
+The Bela starter kit can be sourced from [[https://shop.bela.io/bela/starter-kit]].
 
 If you would like to breakout the USB device and host to a front panel then we recommend the following type of USB right angle to panel mount breakouts:
 - [USB host to panel mount](https://www.amazon.co.uk/gp/product/B0718T9L2F/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
