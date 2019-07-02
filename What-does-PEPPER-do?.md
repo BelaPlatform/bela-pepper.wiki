@@ -1,8 +1,8 @@
 ## What is this module?
 
-PEPPER is a DIY and low-cost solution for integrating your Bela board with modular and Eurorack synths.
+PEPPER is a DIY solution for integrating your Bela board with modular and Eurorack synths.
 
-PEPPER is a custom-designed, bare PCB that comes with a list of common through-hole components for you to source, and instructions for putting it together. Attach PEPPER to your Bela board (sold separately) and you can start prototyping and experimenting with Bela and your modular synth.
+PEPPER is a custom-designed, bare PCB that comes with a list of common through-hole components for you to source, and instructions for putting it together. Attach PEPPER to your [Bela board](https://shop.bela.io/bela/starter-kit) and you can start prototyping and experimenting with Bela and your modular synths.
 
 Once assembled, PEPPER will add all of this in your modular set-up:
 
@@ -23,3 +23,6 @@ Once assembled, PEPPER will add all of this in your modular set-up:
   - 1 GHz ARM Cortex-A8
   - 512Mb RAM
   - Sub-millisecond round-trip latency
+
+This is a DIY project that requires you to solder parts together. If you are looking for a full-fledged Eurorack module, that comes pre-assembled, check out [SALT](https://shop.bela.io/modular/salt) and the [SALT+ expander](https://shop.bela.io/modular/salt-plus).
+
