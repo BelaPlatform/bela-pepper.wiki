@@ -8,7 +8,7 @@ Before beginning read the [[notes on choosing resistor values]].
 
 ![2-resistors-LEDs.JPG](Images/2-resistors-LEDs.JPG)
 
-2. add resistors R1, R3, R5, R12, R17, R19, R21, R23, R2, R4, R6, R9 (87K) for the voltage dividers.
+2. add resistors R1, R3, R5, R12, R17, R19, R21, R23, R2, R4, R6, R9 (68K) for the voltage dividers.
 
 ![3-resistors-VD.JPG](Images/3-resistors-VD.JPG)
 
