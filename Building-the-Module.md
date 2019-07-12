@@ -71,3 +71,6 @@ On the other side of the PCB add the final capacitor, zener diode (again make su
 ![attached](Images/pepper-attaching-bela.jpg)
 
 ![attached](Images/pepper-attaching-bela-2.jpg)
+
+![attached](Images/configuration.jpg)
+
