@@ -31,7 +31,7 @@ Before beginning read the [[notes on choosing resistor values]].
 
 6. attach the male and female headers to the board as shown in the image below. It's important that these are attached at a right angle to the board otherwise you'll have problems getting the Bela board to fit on top.
 
-NOTE: it is recommended that you use the slightly longer pin headers on the two rows of 10 that make contact with the analog input and output of Bela and the row of three pins that connects to the line out of Bela. Normal sized pin headers (6mm) will suffice but you need to make sure that the cape and PCB and pushed together very tightly.
+NOTE: it is recommended that you use the slightly longer pin headers (8mm) on the two rows of 10 that make contact with the analog input and output of Bela and the row of three pins that connects to the line out of Bela. If you don't have longer headers then normal sized pin headers (6mm) will suffice but you need to make sure that the cape and PCB and pushed together very tightly.
 
   - Tip 1 - use a breadboard to hold the pins upright and place the board on top to solder
   - Tip 2 – for single row headers, solder a single pin, and then use your fingers to position the header correctly while heating the soldered pin with the iron.
