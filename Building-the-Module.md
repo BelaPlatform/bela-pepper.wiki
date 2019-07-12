@@ -72,5 +72,7 @@ On the other side of the PCB add the final capacitor, zener diode (again make su
 
 ![attached](Images/pepper-attaching-bela-2.jpg)
 
+The final set is to configure the jumpers at the back of the board. See [(Configuring-the-board)] for more details.
+
 ![attached](Images/configuration.jpg)
 
