@@ -38,8 +38,6 @@ NOTE: it is recommended that you use the slightly longer pin headers (8mm) on th
 
 ![7-pins.JPG](Images/7-pins.JPG)
 
-![8-female.JPG](Images/8-female.JPG)
-
 7. attach the 3.5m sockets. Before soldering place the faceplate over the sockets to ensure correct alignment and height once the module is complete and the faceplate has been added.
 
 ![9-sockets.JPG](Images/9-sockets.JPG)
@@ -52,9 +50,13 @@ NOTE: it is recommended that you use the slightly longer pin headers (8mm) on th
 
 ![13-potentiometers.JPG](Images/13-potentiometers.JPG)
 
-10. attach the regulator, zener diode, flyback diode and two capacitors (photo to be updated).
+10. attach the flyback diode and electrolytic capacitor to the back of the PCB. Make sure you get the polarity of both correct!
 
 ![15-regulator-zener.JPG](Images/15-regulator-zener.JPG)
+
+On the other side of the PCB add the final capacitor, zener diode (again make sure to put this in the correct way around) and the regulator. The text of the regulator should face towards the bottom of the PCB.
+
+![15-regulator-zener-2.JPG](Images/15-regulator-zener-2.JPG)
 
 11. attach the LED bar graph. To ensure this fits flush with the faceplate insert the component and then attach the faceplate. Tighten a few of the pots and let the LED bar graph fall into place against the faceplate. You should now be able to solder this part with it flush to the back of the faceplate (photos to be updated).
 
