@@ -17,7 +17,7 @@ Before beginning read the [[notes on choosing resistor values]].
 ![4-resistors-AOUT.JPG](Images/4-resistors-AOUT.JPG)
 
 4. add the rest of the resistors
-  - for audio input R14, R20 (82K) and R18, R22 (15K)
+  - for audio input R16, R20 (82K) and R18, R22 (15K)
   - for audio output R24, R25 (1K)
   - for the regulator R10 (1K)
   - for the buttons R7, R8 (10K)
