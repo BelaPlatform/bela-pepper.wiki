@@ -36,6 +36,8 @@ Before beginning read the [[notes on choosing resistor values]].
 
 NOTE: it is recommended that you use the slightly longer pin headers (8mm) on the two rows of 10 that make contact with the analog input and output of Bela and the row of three pins that connects to the line out of Bela. If you don't have longer headers then normal sized pin headers (6mm) will suffice but you need to make sure that the cape and PCB and pushed together very tightly.
 
+NOTE2: depending on your rails it might be a tight fit if you solder in the full 16 pin power connection. If you know you will run the module off of 12V then you can just solder pins to the bottom 12 pins of the power connection to make fitting into your rack easier.
+
 ![7-pins.JPG](Images/7-pins.JPG)
 
 7. attach the 3.5m sockets. Before soldering place the faceplate over the sockets to ensure correct alignment and height once the module is complete and the faceplate has been added.
