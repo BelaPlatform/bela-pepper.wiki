@@ -34,9 +34,9 @@ Before beginning read the [[notes on choosing resistor values]].
   - Tip 1 - use a breadboard to hold the pins upright and place the board on top to solder
   - Tip 2 – for single row headers, solder a single pin, and then use your fingers to position the header correctly while heating the soldered pin with the iron.
 
-NOTE: it is recommended that you use the slightly longer pin headers (8mm) on the two rows of 10 that make contact with the analog input and output of Bela and the row of three pins that connects to the line out of Bela. If you don't have longer headers then normal sized pin headers (6mm) will suffice but you need to make sure that the cape and PCB and pushed together very tightly.
+**NOTE 1:** it is recommended that you use the slightly longer pin headers (8mm) on the two rows of 10 that make contact with the analog input and output of Bela and the row of three pins that connects to the line out of Bela. If you don't have longer headers then normal sized pin headers (6mm) will suffice but you need to make sure that the cape and PCB and pushed together very tightly.
 
-NOTE2: depending on your rails it might be a tight fit if you solder in the full 16 pin power connection. If you know you will run the module off of 12V then you can just solder pins to the bottom 12 pins of the power connection to make fitting into your rack easier.
+**NOTE 2:** depending on your rails it might be a tight fit if you solder in the full 16 pin power connection. If you know you will run the module off of 12V then you can just solder pins to the bottom 10 pins of the power connection to make fitting into your rack easier.
 
 ![7-pins.JPG](Images/7-pins.JPG)
 
