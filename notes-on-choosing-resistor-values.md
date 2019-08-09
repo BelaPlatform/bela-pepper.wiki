@@ -13,4 +13,17 @@ The resistor values that we have suggested have been chosen to deal with 0-10V r
   - R23 and POT8 
 - You should try to match the actual resistance of the pot and resistor as best as possible according to the [voltage divider equation](http://www.ohmslawcalculator.com/voltage-divider-calculator) aiming for 4.09V as an output when 10V is passed through the divider and treating the fixed resistor as R1 and the potentiometer as R2.
 
+```
+ + --Vin
+ |
+ Z  Rfix 
+ Z
+ |
+ | Rpot
+ Z/ _____ Vanalog
+/Z
+ |
+ +--Gnd
+```
+
 - if you would like to deal with another range of voltages by default, if for example you have no intention of interfacing the board with Eurorack voltages and would prefer to use it as a standalone version of the Bela for prototyping that all runs on 5V, then you can experiment with the values of these resistors.
