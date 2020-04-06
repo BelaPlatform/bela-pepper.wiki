@@ -4,7 +4,7 @@
 
 Before beginning read the [[notes on choosing resistor values]].
 
-1. add resistors R26-R35 (220) for the LED Bargraoh
+1. add resistors R26-R35 (220) for the LED Bargraph
 
 ![2-resistors-LEDs.JPG](Images/2-resistors-LEDs.JPG)
 
