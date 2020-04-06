@@ -60,7 +60,7 @@ On the other side of the PCB add the final capacitor, zener diode (again make su
 
 ![15-regulator-zener-2.JPG](Images/15-regulator-zener-2.JPG)
 
-11. attach the LED bar graph. To ensure this fits flush with the faceplate insert the component and then attach the faceplate. Tighten a few of the pots and let the LED bar graph fall into place against the faceplate. You should now be able to solder this part with it flush to the back of the faceplate.
+11. attach the LED bar graph and ensure the correct orientation by making sure the cut off corner matches the screenprint. To ensure this fits flush with the faceplate insert the component and then attach the faceplate. Tighten a few of the pots and let the LED bar graph fall into place against the faceplate. You should now be able to solder this part with it flush to the back of the faceplate.
 
 ![10-LED-bargraph.JPG](Images/10-LED-bargraph.JPG)
 
