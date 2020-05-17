@@ -2,7 +2,7 @@
 
 Pepper is a passive breakout interface for Bela, with passive components used to protect Bela's I/Os, but no amplification.
 
-* Only positive voltages (0-10V) can be read from the analog and digital inputs although Pepper is +/-10V safe.
+* Only positive voltages (0-12V) can be read from the analog and digital inputs although Pepper is +/-12V safe.
 
 * External voltages (analog, audio, digital) are scaled down to fit the input range of Bela.
 
