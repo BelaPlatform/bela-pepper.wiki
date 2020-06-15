@@ -20,9 +20,11 @@ The second jumpers from the top decide which voltage source goes to the potentio
 
 ![1-panel-and-pcb.jpg](Images/jumpers-1.jpg)
 
+**IMPORTANT:** on Rev2 PCBs there is an additional set of jumpers which allow you to decide whether the audio output is direct from the Bela or amplified to a range of -5V to 5V. In order to use the amplified output you must be powering Pepper from your Eurorack supply.
+
 ## Customisation of inputs
 
-In the default configuration the 8 pots act as attenuators for the 8 CV-in sockets before they are connected to Bela's analog inputs. These can optionally be re-configured so that up to 4 of the CV-in sockets are repurposed as trigger inputs, connected to Bela's digital inputs, while the corresponding pots are still controlling Bela's analog inputs. 
+In the default configuration the 8 pots act as attenuators for the 8 CV-in sockets before they are connected to Bela's analog inputs. These can optionally be re-configured so that up to 4 of the CV-in sockets are repurposed as trigger inputs, connected to Bela's digital inputs, while the corresponding pots are still controlling Bela's analog inputs.
 
 This is selected through jumpers on the back of the PCB where each input can set to either "digital" for trigger inputs or "analog" for CV input.
 
