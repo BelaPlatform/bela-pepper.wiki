@@ -8,6 +8,8 @@ This board amplifies the audio output using the balanced outputs from Bela. The 
 
 BOM from Mouser is here: [https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=0594fa4c66](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=0594fa4c66)
 
+![schematic](Images/pepper-amp/bare-pcb.jpg)
+
 We use a NE5532AP op amp plus the necessary resistors and capacitors. The only other special component is the half height headers which we use to squeeze this board between the Pepper PCB and Bela cape.
 
 Here's the schematic with resistor and capacitor values:
@@ -18,9 +20,11 @@ Here's a photo of the board with all parts soldered:
 
 ![soldered](Images/pepper-amp/soldered.jpg)
 
-There are power connections on the left hand side of the board. These are two rows per connection. We suggest using the top hold to anchor the wire and soldering to the bottom one as in the picture.
+There are power connections on the left hand side of the board. These are two rows per connection. We suggest using the outer holes to anchor the wire and soldering to the inner holes as in the picture.
 
 We found that the easiest way to the required +/-12V and Ground to the board was to solder these pads to wire which then connect to a header which is plugged into your Eurorack power bus. As ever when plugging things into the power bus DOUBLE CHECK that the pins are aligned correctly.
+
+![schematic](Images/pepper-amp/side-view.jpg)
 
 ![power](Images/pepper-amp/power.jpg)
 
