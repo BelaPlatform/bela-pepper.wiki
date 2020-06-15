@@ -14,4 +14,4 @@ If you would like to breakout the USB device and host to a front panel then we r
 
 The resistor values provided below have been chosen to scale a 0-10V CV input to the full range of the analog inputs on Bela (0-4.09V). For the best results we recommend measuring the resistance of resistors R1, R3, R5, R12, R17, R19, R21, R23 and the 8 pots to ensure that each pair are matched. See [[notes on choosing resistor values]] for more information.
 
-Full BOM can be found here: [https://docs.google.com/spreadsheets/d/1BUI1phuss_qcrpVCZMOLsJpl4wi7_MWmgzUsXbWB4ho/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1BUI1phuss_qcrpVCZMOLsJpl4wi7_MWmgzUsXbWB4ho/edit?usp=sharing)
+Full BOM for Rev2 can be found [here]() and the BOM for Rev1 can be found [here](https://docs.google.com/spreadsheets/d/1BUI1phuss_qcrpVCZMOLsJpl4wi7_MWmgzUsXbWB4ho/edit?usp=sharing).
