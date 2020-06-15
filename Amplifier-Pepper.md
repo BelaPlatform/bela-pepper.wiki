@@ -32,6 +32,8 @@ The 2 half height headers will connect with the Pepper PCB.
 
 On the bottom of the amp board the 4 pins will connect to the balanced audio output of Bela and will need to be soldered in place. It's a tight fit so we recommend soldering to the Bela cape as the very last step once you have fitted the Pepper PCB onto the Bela cape with the amp board sandwiched in between.
 
+You will also need to desolder the 3 pin female socket header on the line output of the Bela cape if you already attached it.
+
 As a reference the connection of header are as follows if you are looking at the amp board on the cape in the same orientation as the above pictures:
 
 ```
