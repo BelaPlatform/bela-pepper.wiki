@@ -2,7 +2,7 @@
 
 This is the build guide for rev2 of Pepper which we have been shipping out since June 2020. If you have rev1 of Pepper please see the [[Building Rev1]] guide.
 
-![End result](Images/rev2/pepper-front-components.jpg)
+![End result](Images/pepper-front-components.jpg)
 
 Before beginning read the [[notes on choosing resistor values]].
 
