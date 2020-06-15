@@ -37,7 +37,7 @@ Before beginning read the [[notes on choosing resistor values]].
 8. add the remaining resistors:
 	- for audio input R16, R20 (82K)
 	- for audio output R25, R56 (100R)
-	- for audio output R24, R57 (1K)
+	- for audio output R24, R57 (1K) and R10 (1K) for the regulator
 
 ![4-resistors-AOUT.jpeg](Images/rev2/step-8.jpeg)
 
