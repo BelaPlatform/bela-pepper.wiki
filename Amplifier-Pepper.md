@@ -12,7 +12,7 @@ We use a NE5532AP op amp plus the necessary resistors and capacitors. The only o
 
 Here's the schematic with resistor and capacitor values:
 
-![schematic](Images/pepper-amp/schematic.JPG)
+![schematic](Images/pepper-amp/schematic.jpg)
 
 Here's a photo of the board with all parts soldered:
 
