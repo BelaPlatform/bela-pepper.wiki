@@ -108,7 +108,7 @@ Before beginning read the [[notes on choosing resistor values]].
 
 ![10-LED-bargraph.jpeg](Images/rev2/step-23.jpeg)
 
-24. add the 4-pin female header to the line output to the Bela cape (J9).
+24. add the 4-pin female header to the line output to the Bela cape (J9). Note that in the below photo there are two 4-pin female headers installed. Only one is necessary on J9.
 
 ![14-bela-header.jpeg](Images/rev2/bela-headers.jpg)
 
