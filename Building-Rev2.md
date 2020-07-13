@@ -110,7 +110,7 @@ Before beginning read the [[notes on choosing resistor values]].
 
 24. add the 4-pin female header to the line output to the Bela cape (J9).
 
-![14-bela-header.jpeg](Images/bela-headers.JPG)
+![14-bela-header.jpeg](Images/bela-headers.jpg)
 
 25. attach the Bela board with Beaglebone Black to Pepper PCB. Ensure that all the pins are aligned before doing so and push on slowly so as not to bend any pins.
 
