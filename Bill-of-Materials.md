@@ -19,7 +19,7 @@ A full BOM for Rev2 in spreadsheet format can be found [here](https://docs.googl
 
 ## USB Breakout
 
-If you would like to breakout the USB device and host to a front panel then we recommend the following type of USB right angle to panel mount breakouts:
+If you would like to breakout the USB device and host to the provided USB breakout faceplate then we recommend the following type of USB right angle to panel mount breakouts:
 - [USB host to panel mount](https://www.amazon.co.uk/gp/product/B0718T9L2F/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
 - [USB device to panel mount](https://www.amazon.co.uk/gp/product/B01GDN99L8/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)
 
