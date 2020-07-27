@@ -28,8 +28,12 @@ In the default configuration the 8 pots act as attenuators for the 8 CV-in socke
 
 This is selected through jumpers on the back of the PCB where each input can set to either "digital" for trigger inputs or "analog" for CV input.
 
+![1-panel-and-pcb.jpg](Images/jumpers-2.jpg)
+
+## I2C Connections
+
 Below this set of 4 pairs of jumpers there is also the I2C connections of Bela broken out to make it easy to connect additional hardware to the board.
 
-Pepper's default configuration uses a 10-segment LED bar connected to Bela's digital outputs. This is great to visualise sequencer steps, levels and much more. Optionally this can be replaced by an array of 10 DIP switches. As the digital outputs can be repurposed as inputs in software, this would then act as 10 discrete digital controls into Bela. It is even possible to use as half and half, with 5 LEDs and 5 DIP switches.
+## Using switches instead of the LED bar
 
-![1-panel-and-pcb.jpg](Images/jumpers-2.jpg)
+Pepper's default configuration uses a 10-segment LED bar connected to Bela's digital outputs. This is great to visualise sequencer steps, levels and much more. Optionally this can be replaced by an array of 10 DIP switches. As the digital outputs can be repurposed as inputs in software, this would then act as 10 discrete digital controls into Bela. It is even possible to use as half and half, with 5 LEDs and 5 DIP switches.
