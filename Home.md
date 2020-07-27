@@ -1,6 +1,6 @@
 # Pepper
 
-![Finished Pepper](Images/pepper-side-money-shot.jpg)
+![Finished Pepper](Images/rev2/side_left_export.png)
 
 ## Building Pepper
 
