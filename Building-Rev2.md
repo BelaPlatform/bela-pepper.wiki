@@ -108,9 +108,9 @@ Before beginning read the [[notes on choosing resistor values]].
 
 ![10-LED-bargraph.jpeg](Images/rev2/step-23.jpeg)
 
-24. add the female header to the line output to the Bela cape.
+24. add a 4-pin female socket header to the line output to the Bela cape (J9). Note that in the below photo there are two rows of 4-pin female headers installed. Only one is required on the row marked J9 but if you only have a 4x2 header then it is fine to install the whole thing. If you have bought the BOM from Mouser you will have a longer strip of female socket headers which it is necessary to cut down. This is easily done with wire cutters but requires sacrificing one of the sockets to get a clean cut (if you want 4 pins, cut at socket number 5).
 
-![14-bela-header.jpeg](Images/14-bela-header.JPG)
+![14-bela-header.jpeg](Images/rev2/bela-headers.jpg)
 
 25. attach the Bela board with Beaglebone Black to Pepper PCB. Ensure that all the pins are aligned before doing so and push on slowly so as not to bend any pins.
 
