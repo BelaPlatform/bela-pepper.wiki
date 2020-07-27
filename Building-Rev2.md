@@ -4,7 +4,7 @@ This is the build guide for rev2 of Pepper which we have been shipping out since
 
 ![End result](Images/rev2/side_export.png)
 
-Before beginning please read the [[notes on choosing resistor values]]. Although this is not an overly complicated build it might be a bit tricky for first-time solderers. If that's you then please check out this [soldering guide](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) and do a few practice circuits before taking on this build. For an experienced diyer this module should take an afternoon to solder up and get making sound.
+Before beginning please read the [[notes on choosing resistor values]]. Although this is not an overly complicated build it might be a bit tricky for first-time solderers. If that's you then please check out this [soldering guide](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) and do a few practice circuits before taking on this build. For an experienced diyer this module should take an afternoon to solder up and configure and then you'll be making sound!
 
 # Step-by-step
 
