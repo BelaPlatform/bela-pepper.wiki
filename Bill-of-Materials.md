@@ -1,8 +1,8 @@
 The Pepper PCB and Faceplate are available here: [https://shop.bela.io/collections/modular/products/pepper](https://shop.bela.io/collections/modular/products/pepper).
 
-![1-panel-and-pcb.jpg](Images/1-panel-and-pcb.JPG)
+![1-panel-and-pcb.jpg](Images/rev2/faceplate-pcb.png)
 
-A Mouser project with all the components aside from the [Thonkicon Mono plugs](https://www.thonk.co.uk/shop/thonkiconn/) and USB cables (see below) is available:
+A Mouser project with all the components aside from the [Thonkicon Mono plugs](https://www.thonk.co.uk/shop/thonkiconn/), knobs, and USB cables (see below) is available:
 - For Rev2 (boards shipped after June 2020 with 4 buttons) [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=86E6C83125)
 - For Rev1 (boards shipped before April 2020 with 2 buttons) [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
 
