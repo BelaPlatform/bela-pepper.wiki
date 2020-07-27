@@ -2,7 +2,7 @@ The resistor values that we have suggested have been chosen to deal with 0-10V r
 
 - the values of resistor we have provided generally do a fine job at giving you the vast majority of the range of the analog inputs. However, due to varying tolerances in components there may be a 5% +/- of range that is not utilised (either through clipping or through the signal not reaching the full range of the input).
 
-- if you want to be sure to use the full range of the analog input we recommend measuring the resistance of each component, in particular each potentiometer and relative resistor in the voltage divider namely: 
+- if you want to be extra sure to use the full range of the analog input we recommend measuring the resistance of each component, in particular each potentiometer and relative resistor in the voltage divider namely: 
   - R12 and POT1
   - R3 and POT2
   - R1 and POT3
@@ -14,13 +14,13 @@ The resistor values that we have suggested have been chosen to deal with 0-10V r
 - You should try to match the actual resistance of the pot and resistor as best as possible according to the [voltage divider equation](http://www.ohmslawcalculator.com/voltage-divider-calculator) aiming for 4.09V as an output when 10V is passed through the divider and treating the fixed resistor as R1 and the potentiometer as R2.
 
 ```
- + _____Vin
+ + ---------- Vin, from other Eurorack gear (0-10V)
  |
- Z  Rfix 
+ Z  R1 (fixed resistor) 
  Z
  |
- | Rpot
- Z/ _____ Vanalog
+ | R2 (potentiometer)
+ Z/ _________ Vanalog, connected to Bela (0-4.09V)
 /Z
  |
  +_____Gnd
