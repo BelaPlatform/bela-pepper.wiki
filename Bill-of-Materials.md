@@ -22,7 +22,3 @@ A full BOM for Rev2 in spreadsheet format can be found [here](https://docs.googl
 If you would like to breakout the USB device and host to the provided USB breakout faceplate then we recommend the following type of USB right angle to panel mount breakouts:
 - [USB host to panel mount](https://www.amazon.co.uk/gp/product/B0718T9L2F/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
 - [USB device to panel mount](https://www.amazon.co.uk/gp/product/B01GDN99L8/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)
-
-## A note on resistor values
-
-The resistor values provided have been chosen to scale a 0-10V CV input to the full range of the analog inputs on Bela (0-4.09V). Due to slight tolerance differences in the impedance of resistors 5% +/- of input range may not be utilised  unless you measure the actual resistance of the potentiometers and their accompanying fixed resistor and match them accordingly. See [[notes on choosing resistor values]] for more information.
