@@ -1,6 +1,4 @@
-## What is this module?
-
-PEPPER is a DIY solution for integrating your Bela board with modular and Eurorack synths.
+**PEPPER** is a DIY solution for integrating your Bela board with modular and Eurorack synths.
 
 ![Finished Pepper](Images/rev2/side_left_export.jpg)
 
