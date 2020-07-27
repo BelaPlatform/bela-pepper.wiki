@@ -4,7 +4,7 @@ This is the build guide for rev2 of Pepper which we have been shipping out since
 
 ![End result](Images/rev2/side_export.png)
 
-Before beginning read the [[notes on choosing resistor values]].
+Before beginning please read the [[notes on choosing resistor values]].
 
 1. add resistors R26-R35 (220) for the LED Bargraph
 
