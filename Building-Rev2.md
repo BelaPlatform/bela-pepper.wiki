@@ -1,10 +1,12 @@
 # Populating the boards
 
-This is the build guide for rev2 of Pepper which we have been shipping out since June 2020. If you have rev1 of Pepper please see the [[Building Rev1]] guide.
+This is the build guide for rev2 of Pepper which we have been shipping out since June 2020. If you have a rev1 version of Pepper from before that point then please see the [[Building Rev1]] guide.
 
-![End result](Images/rev2/full-module.JPG)
+![End result](Images/rev2/side_export.png)
 
-Before beginning read the [[notes on choosing resistor values]].
+Before beginning please read the [[notes on choosing resistor values]]. Although this is not an overly complicated build it might be a bit tricky for first-time solderers. If that's you then please check out this [soldering guide](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) and do a few practice circuits before taking on this build. For an experienced diyer this module should take an afternoon to solder up and configure and then you'll be making sound!
+
+# Step-by-step
 
 1. add resistors R26-R35 (220) for the LED Bargraph
 
