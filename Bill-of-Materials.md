@@ -25,4 +25,4 @@ If you would like to breakout the USB device and host to a front panel then we r
 
 ## A note on resistor values
 
-The resistor values provided below have been chosen to scale a 0-10V CV input to the full range of the analog inputs on Bela (0-4.09V). For the best results we recommend measuring the resistance of resistors R1, R3, R5, R12, R17, R19, R21, R23 and the 8 pots to ensure that each pair are matched. See [[notes on choosing resistor values]] for more information.
+The resistor values provided have been chosen to scale a 0-10V CV input to the full range of the analog inputs on Bela (0-4.09V). Due to slight tolerance differences in the impedance of resistors you may not get the full scale of analog inputs (3-4% difference) unless you measure the actual resistance of the potentiometers and their accompanying fixed resistor. See [[notes on choosing resistor values]] for more information.
