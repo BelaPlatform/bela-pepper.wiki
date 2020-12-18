@@ -4,7 +4,7 @@ When it comes to the digital elements of Bela the pin numbering is a bit less or
 
 |LED output pins are as follows from left to right|
 |-------------------------------------------------|
-|PD: 17, 18, 21, 13, 14, 11, 12, 15, 16, 19 |
+|PD: | 17 | 18 | 21 | 13 | 14 | 11 | 12 | 15 | 16 | 19 |
 |C++: 6, 7, 10, 2, 3, 0, 1, 4, 5, 8 |
 
 Buttons input pins
