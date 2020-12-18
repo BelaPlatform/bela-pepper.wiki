@@ -14,4 +14,5 @@
 
 1. [[What does PEPPER do?]]
 1. [[Technical Notes]]
+1. [[Pin numbering]]
 1. [[Projects]]
