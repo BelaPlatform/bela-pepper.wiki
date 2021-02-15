@@ -20,5 +20,5 @@ A full BOM for Rev2 in spreadsheet format can be found [here](https://docs.googl
 ## USB Breakout
 
 If you would like to breakout the USB device and host to the provided USB breakout faceplate then we recommend the following type of USB right angle to panel mount breakouts:
-- [USB host to panel mount](https://www.amazon.co.uk/gp/product/B0718T9L2F/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
-- [USB device to panel mount](https://www.ebay.co.uk/itm/50cm-Right-Angle-Mini-Male-to-USB-2-0-Type-B-Female-Printer-Panel-Mount-Cable/231960959391?epid=1673855507&hash=item3601f3599f:g:jbMAAOSwepZXS-oM)
+- USB host to panel mount: [link 1](https://www.amazon.co.uk/gp/product/B0718T9L2F/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+- USB device to panel mount: [link 1](https://www.amazon.com/female-panel-mount-right-extension/dp/B00NIGFUF8), [link 2](https://www.ebay.com/itm/USB-2-0-Right-Angle-Mini-B-to-B-Female-Extension-Cable-Panel-Mount-/182436137244), [link 3](https://www.alibaba.com/product-detail/Black-USB-2-0-B-Female_1600148686822.html?spm=a2700.galleryofferlist.normal_offer.d_image.622c170aGDoMvE)
