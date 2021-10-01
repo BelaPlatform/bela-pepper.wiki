@@ -42,6 +42,10 @@ In order to use the DIP switch it is necessary to enable the built-in pullup res
 
 To do this you just need to open up the IDE in a browser and in the console at the very bottom of the screen (you will see there is a small area where you can click and write commands next to where is says root@bela ~/Bela#) copy and paste the following and click enter.
 
-sed -i "s/0x27\(.*INPUT_\)\(PULLDOWN\)/0x37\1PULLUP/" /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dts;rm -rf /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dtbo;make -C /opt/bb.org-overlays/ all install;
+```
+sed -i "s/0x27\(.*INPUT_\)\(PULLDOWN\)/0x37\1PULLUP/" /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dts;
+rm -rf /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dtbo;
+make -C /opt/bb.org-overlays/ all install;
+```
 
 You will see a bunch of text printed to the console. Reboot the board via the Shutdown button in the IDE. When you reboot the board you will be good to go. Note that this means your digital inputs will now be default HIGH instead of default LOW.
