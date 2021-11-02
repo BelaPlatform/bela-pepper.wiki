@@ -30,7 +30,7 @@ We found that the easiest way to the required +/-12V and Ground to the board was
 
 # Testing 
 
-The schematic for the board is here: [https://github.com/BelaPlatform/bela-pepper/wiki/Amplifier-Pepper](https://github.com/BelaPlatform/bela-pepper/wiki/Amplifier-Pepper). The differential gain is 15k/5.6k, that is a factor of 2.68. 
+The schematic for the board can be seen at the top of this page. The differential gain is 15k/5.6k, that is a factor of 2.68. 
 
 To test this board you can you use the GND (0V) and 3.3V signals available from Bela. If you apply 3.3V to the + input and 0V to the - input of a channel you should be able to read 3.3V * 2.68 = 8.84V at the output. Check with a multimeter in DC voltage mode. Conversely, applying 3.3V to the - input and 0V to the + input should give -3.3V * 2.68 = -8.84V at the output. Once verified then you're ready to install.
 
