@@ -1,6 +1,6 @@
 # Amplifier board for Rev1 of PEPPER
 
-Dedicated PCB for improving the signal-to-noise ratio of the audio outs on the first rev of Pepper. Please email robert (@) bela.io if you would like one.
+Dedicated PCB for improving the signal-to-noise ratio of the audio outs on the first rev of Pepper. Please email robert (@) bela.io if you would like one. Please note that this is not the easiest board to install and we recommend this only for confident module builders, as it is a tight fit between the Pepper PCB and Bela cape and may require desoldering.
 
 See forum for full discussion: https://forum.bela.io/d/973-switching-noise-pepper/19
 
@@ -27,6 +27,14 @@ We found that the easiest way to the required +/-12V and Ground to the board was
 ![schematic](Images/pepper-amp/side-view.jpg)
 
 ![power](Images/pepper-amp/power.jpg)
+
+# Testing 
+
+The schematic for the board can be seen at the top of this page. The differential gain is 15k/5.6k, that is a factor of 2.68. 
+
+To test this board you can you use the GND (0V) and 3.3V signals available from Bela. If you apply 3.3V to the + input and 0V to the - input of a channel you should be able to read 3.3V * 2.68 = 8.84V at the output. Check with a multimeter in DC voltage mode. Conversely, applying 3.3V to the - input and 0V to the + input should give -3.3V * 2.68 = -8.84V at the output. Once verified then you're ready to install.
+
+# Installing
 
 The 2 half height headers will connect with the Pepper PCB.
 
