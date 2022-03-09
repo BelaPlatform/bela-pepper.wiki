@@ -55,7 +55,7 @@ Before beginning please read the [[notes on choosing resistor values]]. Although
 
 ![6-capacitors.jpeg](Images/rev2/step-11.jpeg)
 
-12. add the 100nF capacitors C14, C15.
+12. add the 0.1uF capacitors C14, C15.
 
 ![6-capacitors.jpeg](Images/rev2/step-12.jpeg)
 
