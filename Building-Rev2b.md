@@ -12,7 +12,7 @@ Before beginning please read the [[notes on choosing resistor values]]. Although
 
 ![2-resistors-LEDs.JPG](Images/rev2/step-1.jpg)
 
-2. add resistors R1, R3, R5, R12, R17, R19, R21, R23 (150K) and R2, R4, R6, R9 (68K) for the voltage dividers. NOTE: this image shows old values and shall be updated soon.
+2. add resistors R1, R3, R5, R12, R17, R19, R21, R23 (150K) and R2, R4, R6, R9 (68K) for the voltage dividers. NOTE: this image shows old resistor values and shall be updated soon. Make sure and put the correct value in the correct place.
 
 ![3-resistors-VD.jpeg](Images/rev2/step-2.jpeg)
 
@@ -43,7 +43,7 @@ Before beginning please read the [[notes on choosing resistor values]]. Although
 
 ![4-resistors-AOUT.jpeg](Images/rev2/step-8.jpeg)
 
-9. add the 150pF capacitors C1 - C8 for the pots.
+9. add the 220pF capacitors C1 - C8 for the pots.
 
 ![6-capacitors.jpeg](Images/rev2/step-9.jpeg)
 
@@ -51,7 +51,7 @@ Before beginning please read the [[notes on choosing resistor values]]. Although
 
 ![6-capacitors.jpeg](Images/rev2/step-10.jpeg)
 
-11. add the 100pF capacitors C11, C18.
+11. add the 0.1uF capacitors C11, C18.
 
 ![6-capacitors.jpeg](Images/rev2/step-11.jpeg)
 
@@ -63,7 +63,7 @@ Before beginning please read the [[notes on choosing resistor values]]. Although
 
 ![6-capacitors.jpeg](Images/rev2/step-13.jpeg)
 
-14. attach the flyback diode and electrolytic capacitor to the back of the PCB. Again make sure you get the polarity of both components correct!
+14. attach the flyback diode (1N4500 or equivalent) and electrolytic capacitor to the back of the PCB. Again make sure you get the polarity of both components correct!
 
 ![6-capacitors.jpeg](Images/rev2/step-14.jpeg)
 
@@ -94,7 +94,7 @@ Before beginning please read the [[notes on choosing resistor values]]. Although
 
 ![12-buttons.jpeg](Images/rev2/step-19.jpeg)
 
-20. attach the 8 50K potentiometers. Before soldering in the side supports check alignment with the faceplate. Cut lugs on the top of the pot if necessary.
+20. attach the 8 100K potentiometers. Before soldering in the side supports check alignment with the faceplate. Cut lugs on the top of the pot if necessary.
 
 ![13-potentiometers.jpeg](Images/rev2/step-20.jpeg)
 
