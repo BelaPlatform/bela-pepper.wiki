@@ -11,7 +11,6 @@ The Bela starter kit can be sourced from [[https://shop.bela.io/products/bela-st
 A Mouser basket for most of the components is available here:
 - For Rev2b (any boards shipped after April 2022 and full DIY kits) [coming soon]()
 ***
-- For Rev2 (LEGACY: boards shipped after June 2020 with 4 buttons) [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=86E6C83125)
 - For Rev1 (LEGACY: boards shipped before April 2020 with 2 buttons) [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
 
 This basket contains everything aside from the [Thonkicon Mono plugs](https://www.thonk.co.uk/shop/thonkiconn/), the [100k pots](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/), and [knobs](https://www.thonk.co.uk/shop/1900h-d/) (both available from Thonk and other retailers), and the USB cables which are only necessary if you want to use the USB breakout (see below).
