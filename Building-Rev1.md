@@ -3,6 +3,9 @@
 
 Please see the latest build guide: [[Building Rev2b]]
 
+***
+
+
 # Populating the boards
 
 This is the build guide for rev1 of Pepper which we stopped shipping in April 2020. If you have a more recent board then please see the [[Building Rev2]] guide.
