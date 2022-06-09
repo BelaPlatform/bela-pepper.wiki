@@ -20,7 +20,7 @@ The second jumpers from the top decide which voltage source goes to the potentio
 
 ![1-panel-and-pcb.jpg](Images/jumpers-1.jpg)
 
-**IMPORTANT:** on Rev2 PCBs there is an additional set of jumpers which allow you to decide whether the audio output is direct from the Bela or amplified to a range of -5V to 5V. In order to use the amplified output you must be powering Pepper from your Eurorack supply.
+**IMPORTANT:** on Rev2b PCBs there is an additional set of jumpers which allow you to decide whether the audio output is direct from the Bela or amplified to a range of -5V to 5V. In order to use the amplified output you must be powering Pepper from your Eurorack supply.
 
 ## Customisation of inputs
 
