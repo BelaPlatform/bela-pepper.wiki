@@ -1,6 +1,6 @@
 # Populating the boards
 
-This is the current build guide for Pepper which should be used for all kits purchased after April 2022. This covers all DIY kits bought from Thonk and from shop.bela.io. Your PCB will be marked with rev2 but we have updated some capacitor and pot values in the BOM, hence the rev2b. 
+This is the current build guide for Pepper which should be used for all full diy kits purchased after April 2022. This covers all DIY kits bought from Thonk and from shop.bela.io. Your PCB will be marked with **rev2**. 
 
 ![End result](Images/rev2/side_export.png)
 
