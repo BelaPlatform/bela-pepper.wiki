@@ -45,19 +45,19 @@ This is not an overly complicated build but it might be a bit tricky for first-t
 
 ![4-resistors-AOUT.jpeg](Images/rev2/step-8.jpeg)
 
-9. add the 220pF capacitors C1 - C8 for the pots.
+9. add the 220pF (221) capacitors C1 - C8 for the pots.
 
 ![6-capacitors.jpeg](Images/rev2/step-9.jpeg)
 
-10. add the 1nF capacitors C12, C13, C16, C17.
+10. add the 1nF (102) capacitors C12, C13, C16, C17.
 
 ![6-capacitors.jpeg](Images/rev2/step-10.jpeg)
 
-11. add the 0.1nF capacitors C11, C18.
+11. add the 0.1nF (100 or 101 depending on manufacturer) capacitors C11, C18.
 
 ![6-capacitors.jpeg](Images/rev2/step-11.jpeg)
 
-12. add the 0.1uF capacitors C14, C15.
+12. add the 0.1uF (104) capacitors C14, C15.
 
 ![6-capacitors.jpeg](Images/rev2/step-12.jpeg)
 
