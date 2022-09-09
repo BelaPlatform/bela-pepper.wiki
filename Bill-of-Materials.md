@@ -2,7 +2,6 @@ Pepper Full DIY kit with everything you need for the build are available here: [
 
 ![1-panel-and-pcb.jpg](Images/rev2/full-diy-kits.002.jpg)
 
-The Bela starter kit can be sourced from [[https://shop.bela.io/products/bela-starter-kit]].
 
 ![1-panel-and-pcb.jpg](Images/rev2/bela-starter-kit.png)
 
@@ -14,6 +13,9 @@ A Mouser basket for most of the components is available here:
 - For Rev1 (LEGACY: boards shipped before April 2020 with 2 buttons) [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
 
 This basket contains everything aside from the [Thonkicon Mono plugs](https://www.thonk.co.uk/shop/thonkiconn/), the [100k pots](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/), and [knobs](https://www.thonk.co.uk/shop/1900h-d/) (both available from Thonk and other retailers), and the USB cables which are only necessary if you want to use the USB breakout (see below).
+
+In addition you will need the [Bela starter kit](https://shop.bela.io/products/bela-starter-kit) and [Pepper PCB and Faceplates](https://shop.bela.io/collections/modular/products/pepper).
+
 
 A full current BOM in spreadsheet format can be found [here](https://docs.google.com/spreadsheets/d/1xBQf8yXyUFZn24AjyEMGeWDLxnh3omCvXjbZMxAv8pk/edit#gid=684398623). For legacy purposes here is the BOM for [Rev2 old BOM before March 2022](https://docs.google.com/spreadsheets/d/1dRv1HIXhBePX3jIj9A9aZBIju0vjQkcSfwClg1JIWbA/edit?usp=sharing) and [Rev1](https://docs.google.com/spreadsheets/d/1BUI1phuss_qcrpVCZMOLsJpl4wi7_MWmgzUsXbWB4ho/edit?usp=sharing).
 
