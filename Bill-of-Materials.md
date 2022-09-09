@@ -1,6 +1,6 @@
 Pepper Full DIY kit with everything you need for the build are available here: [https://shop.bela.io/collections/modular/products/pepper-full-diy-kit](https://shop.bela.io/collections/modular/products/pepper-full-diy-kit).
 
-![1-panel-and-pcb.jpg](Images/rev2/faceplate-pcb.png)
+![1-panel-and-pcb.jpg](Images/rev2/full-diy-kits.002.jpg)
 
 The Bela starter kit can be sourced from [[https://shop.bela.io/products/bela-starter-kit]].
 
