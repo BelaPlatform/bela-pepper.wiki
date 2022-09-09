@@ -1,6 +1,6 @@
 # Populating the boards
 
-This is the build guide for rev2b of Pepper which we have been shipping out since April 2022. If you have a rev1 or rev2 version of Pepper from before that point then please see the [[Building Rev1]] and [[Building Rev2]] guide.
+This is the build guide for rev2b of Pepper which we have been shipping out since April 2022. If you have a rev1 or rev2 version of Pepper from before that point then please see the [[Legacy Building Rev1]] and [[Building Rev2]] guide.
 
 ![End result](Images/rev2/side_export.png)
 
