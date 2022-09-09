@@ -53,7 +53,7 @@ This is not an overly complicated build but it might be a bit tricky for first-t
 
 ![6-capacitors.jpeg](Images/rev2/step-10.jpeg)
 
-11. add the 0.1uF capacitors C11, C18.
+11. add the 0.1nF capacitors C11, C18.
 
 ![6-capacitors.jpeg](Images/rev2/step-11.jpeg)
 
