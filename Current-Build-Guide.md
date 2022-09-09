@@ -61,7 +61,7 @@ This is not an overly complicated build but it might be a bit tricky for first-t
 
 ![6-capacitors.jpeg](Images/rev2/step-12.jpeg)
 
-13. add the final capacitor C9 (0.1uF) and the zener diode (make sure to get the polarity of the diode correct, match the line on the diode to the line on the silkscreen).
+13. add the final capacitor C9 (0.1uF 104) and the zener diode (make sure to get the polarity of the diode correct, match the line on the diode to the line on the silkscreen).
 
 ![6-capacitors.jpeg](Images/rev2/step-13.jpeg)
 
