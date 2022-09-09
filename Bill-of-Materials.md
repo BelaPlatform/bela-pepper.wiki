@@ -2,12 +2,9 @@ Pepper Full DIY kit with everything you need for the build are available here: [
 
 ![1-panel-and-pcb.jpg](Images/rev2/full-diy-kits.002.jpg)
 
-
-![1-panel-and-pcb.jpg](Images/rev2/bela-starter-kit.png)
-
 ## Components
 
-A Mouser basket for most of the components is available here:
+If you prefer to source your own components then there is Mouser basket for most of the components available here:
 - CURRENT BOM for Rev2 [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=86E6C83125)
 ***
 - For Rev1 (LEGACY: boards shipped before April 2020 with 2 buttons) [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
