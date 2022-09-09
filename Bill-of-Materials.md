@@ -1,4 +1,4 @@
-The Pepper PCB and Faceplate are available here: [https://shop.bela.io/collections/modular/products/pepper](https://shop.bela.io/collections/modular/products/pepper).
+Pepper Full DIY kit with everything you need for the build are available here: [https://eu.shop.bela.io/collections/modular/products/pepper-full-diy-kit](https://eu.shop.bela.io/collections/modular/products/pepper-full-diy-kit).
 
 ![1-panel-and-pcb.jpg](Images/rev2/faceplate-pcb.png)
 
