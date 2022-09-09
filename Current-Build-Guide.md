@@ -1,8 +1,8 @@
 # Populating the boards
 
-This is the current build guide for Pepper which should be used for all full diy kits purchased after April 2022. This covers all DIY kits bought from Thonk and from shop.bela.io. Your PCB will be marked with **rev2**. 
+This is the current build guide for Pepper which should be used for all full DIY kits purchased after April 2022. This covers both DIY kits bought from Thonk and from shop.bela.io. Your PCB will be marked with **rev2**. 
 
-If you have bought your own components please amke sure you have bought the most up to date BOM. If you purchased your components before March 2022 then please follow this [legacy build guide for rev2](https://github.com/BelaPlatform/bela-pepper/wiki/LEGACY-Building-Rev2-old-BOM).
+If you bought your own components please make sure you have bought the most [up to date BOM](https://github.com/BelaPlatform/bela-pepper/wiki/Bill-of-Materials). If you purchased your components before March 2022 then please follow this [legacy build guide for rev2](https://github.com/BelaPlatform/bela-pepper/wiki/LEGACY-Building-Rev2-old-BOM).
 
 ![End result](Images/rev2/side_export.png)
 
