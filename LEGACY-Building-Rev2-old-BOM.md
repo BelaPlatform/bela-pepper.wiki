@@ -1,6 +1,6 @@
 # LEGACY DOCUMENTATION!
 
-Please see the [[latest build guide]]
+Please see the [[current build guide]]
 
 ***
 
