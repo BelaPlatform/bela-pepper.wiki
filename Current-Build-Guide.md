@@ -2,6 +2,8 @@
 
 This is the current build guide for Pepper which should be used for all full diy kits purchased after April 2022. This covers all DIY kits bought from Thonk and from shop.bela.io. Your PCB will be marked with **rev2**. 
 
+If you have bought your own components please amke sure you have bought the most up to date BOM. If you purchased your components before March 2022 then please follow this [legacy build guide for rev2](https://github.com/BelaPlatform/bela-pepper/wiki/LEGACY-Building-Rev2-old-BOM).
+
 ![End result](Images/rev2/side_export.png)
 
 Before beginning please read the [[notes on choosing resistor values]]. Although this is not an overly complicated build it might be a bit tricky for first-time solderers. If that's you then please check out this [soldering guide](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) and do a few practice circuits before taking on this build. For an experienced diyer this module should take an afternoon to solder up and configure and then you'll be making sound!
