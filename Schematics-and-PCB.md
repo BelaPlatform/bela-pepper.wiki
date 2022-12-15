@@ -1,7 +1,7 @@
 
 Pepper rev2:
 - [interactive BOM](https://learn.bela.io/assets/ibom/pepper-rev2b/ibom.html)
-- [schematics](Design Files/renders/Schematic/pepper-rev2b-schematic.png)
+- [schematics](Design\ Files/renders/Schematic/pepper-rev2b-schematic.png)
 
 Pepper rev1:
 - [PCB top](Images/pepper-top.jpg)
