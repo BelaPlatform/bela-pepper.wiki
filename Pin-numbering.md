@@ -9,13 +9,13 @@ C++: 6, 7, 10, 2, 3, 0, 1, 4, 5, 8
 ```
 
 ```
-Buttons input pins:
+Button input pins, left to right:
 PD: 26, 25, 24, 23
-CPP: 15. 14. 13. 12
+C++: 15, 14, 13, 12
 ```
 
 ```
 Trigger input pins when configured on the back (shared with the buttons):
 PD: 26, 25, 24, 23
-CPP: 15, 14, 13, 12
+C++: 15, 14, 13, 12
 ```
