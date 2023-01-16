@@ -2,6 +2,10 @@ Pepper Full DIY kit with everything you need for the build are available here: [
 
 ![1-panel-and-pcb.jpg](Images/rev2/full-diy-kits.002.jpg)
 
+## Interactive BOM
+
+You can also check out our [interactive BOM](https://learn.bela.io/assets/ibom/pepper-rev2b/ibom.html) which can be a useful reference for the build.
+
 ## Components
 
 If you prefer to source your own components then there is Mouser basket for most of the components available here:
