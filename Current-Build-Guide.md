@@ -80,6 +80,8 @@ This is not an overly complicated build but it might be a bit tricky for first-t
 
 **NOTE:** depending on your rails it might be a tight fit if you solder in the full 16 pin power connection. If you know you will run the module off of 12V then you can just solder pins to the bottom 10 pins of the power connection to make fitting into your rack easier.
 
+**NOTE:** if you bought the full DIY kit from us then we recommend checking the Eurorack Power Cable which is included. This will be 10 pin on the side which attaches to the module, and 16 pins on the side which attached to the power bus. For that reason you should solder only the bottom ten pins.
+
 ![6-capacitors.jpeg](Images/rev2/step-16.jpeg)
 
 17. attach the second group of longer headers to the board as well as the 3 pin female socket towards the bottom.
