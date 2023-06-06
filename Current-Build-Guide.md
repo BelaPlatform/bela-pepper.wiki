@@ -65,7 +65,7 @@ This is not an overly complicated build but it might be a bit tricky for first-t
 
 ![6-capacitors.jpeg](Images/rev2/step-13.jpeg)
 
-14. attach the flyback diode (1N4500 or equivalent) and electrolytic capacitor to the back of the PCB. Again make sure you get the polarity of both components correct!
+14. attach the flyback diode (1N4148, 1N4500, IN5400 or equivalent) and electrolytic capacitor to the back of the PCB. Again make sure you get the polarity of both components correct!
 
 ![6-capacitors.jpeg](Images/rev2/step-14.jpeg)
 
