@@ -15,3 +15,15 @@ C++ (digitalRead()): 15, 14, 13, 12
 ```
 
 CV IN 4 through CV IN 7 jack sockets can be configured [via jumpers](https://github.com/BelaPlatform/bela-pepper/wiki/Configuring-the-board#customisation-of-inputs) so that they are connected to digital inputs in parallel with the buttons. See pinout of buttons above.
+
+V1 of the board has slightly different pin numbering:
+
+```
+CV 4 -> pd: 22
+CV 5 -> pd: 20
+CV 6 -> pd: 23
+CV 7 -> pd: 24
+
+Button 1 -> pd: 25
+Button 2 -> pd: 26
+```
