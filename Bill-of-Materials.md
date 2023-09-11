@@ -6,20 +6,21 @@ Pepper Full DIY kit with everything you need for the build are available here: [
 
 You can also check out our [interactive BOM](https://learn.bela.io/assets/ibom/pepper-rev2b/ibom.html) which can be a useful reference for the build.
 
-## Components
+## Components for Rev2
 
-If you prefer to source your own components then there is Mouser basket for most of the components available here:
-- CURRENT BOM for Rev2 [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=86E6C83125)
-***
-- For Rev1 (LEGACY: boards shipped before April 2020 with 2 buttons) [click here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8)
+If you prefer to source your own components then there is Mouser basket for most of the components available [here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=86E6C83125).
 
-This basket contains everything aside from the [Thonkicon Mono plugs (PJ398SM)](https://www.thonk.co.uk/shop/thonkiconn/), the [B100k pots](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/), and [knobs](https://www.thonk.co.uk/shop/1900h-d/) (both available from Thonk and other retailers), and the USB cables which are only necessary if you want to use the USB breakout (see below).
+This basket contains everything aside from the [Thonkicon Mono plugs (PJ398SM)](https://www.thonk.co.uk/shop/thonkiconn/), the [B100k pots](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/), and [knobs](https://www.thonk.co.uk/shop/1900h-d/) (all available from Thonk and other retailers), and the USB cables which are only necessary if you want to use the USB breakout (see below).
 
 In addition you will need the [Bela starter kit](https://shop.bela.io/products/bela-starter-kit) and [Pepper PCB and Faceplates](https://shop.bela.io/collections/modular/products/pepper).
 
+A full current BOM in spreadsheet format can be found [here](https://docs.google.com/spreadsheets/d/1xBQf8yXyUFZn24AjyEMGeWDLxnh3omCvXjbZMxAv8pk/edit#gid=684398623). For legacy purposes here is the BOM for [Rev2 old BOM before March 2022](https://docs.google.com/spreadsheets/d/1dRv1HIXhBePX3jIj9A9aZBIju0vjQkcSfwClg1JIWbA/edit?usp=sharing).
 
-A full current BOM in spreadsheet format can be found [here](https://docs.google.com/spreadsheets/d/1xBQf8yXyUFZn24AjyEMGeWDLxnh3omCvXjbZMxAv8pk/edit#gid=684398623). For legacy purposes here is the BOM for [Rev2 old BOM before March 2022](https://docs.google.com/spreadsheets/d/1dRv1HIXhBePX3jIj9A9aZBIju0vjQkcSfwClg1JIWbA/edit?usp=sharing) and [Rev1](https://docs.google.com/spreadsheets/d/1BUI1phuss_qcrpVCZMOLsJpl4wi7_MWmgzUsXbWB4ho/edit?usp=sharing).
+## Components for Rev 1
 
+For Rev1 (LEGACY: boards shipped before April 2020 with 2 buttons), the Mouser BOM is [here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=b9e1371da8).
+To this you'll need to add the Thonkiconn jacks, potentiometers and knobs linked above.
+A full BOM in spreadsheet format can be found [here](https://docs.google.com/spreadsheets/d/1BUI1phuss_qcrpVCZMOLsJpl4wi7_MWmgzUsXbWB4ho/edit?usp=sharing).
 
 ## USB Breakout
 
