@@ -6,7 +6,7 @@ Pepper Full DIY kit with everything you need for the build are available here: [
 
 If you prefer to source your own components then there is Mouser basket for most of the components available [here](https://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=86E6C83125).
 
-This basket contains everything aside from the [Thonkicon Mono plugs (PJ398SM)](https://www.thonk.co.uk/shop/thonkiconn/), the [B100k pots](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/), and [knobs](https://www.thonk.co.uk/shop/1900h-d/) (all available from Thonk and other retailers), and the USB cables which are only necessary if you want to use the USB breakout (see below).
+This basket contains everything aside from the [Thonkicon Mono plugs (PJ398SM)](https://www.thonk.co.uk/shop/thonkiconn/), the [B100k linear vertical pots](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/), and [knobs](https://www.thonk.co.uk/shop/1900h-d/) (all available from Thonk and other retailers), and the USB cables which are only necessary if you want to use the USB breakout (see below).
 
 In addition you will need the [Bela starter kit](https://shop.bela.io/products/bela-starter-kit) and [Pepper PCB and Faceplates](https://shop.bela.io/collections/modular/products/pepper).
 
