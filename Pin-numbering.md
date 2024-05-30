@@ -5,13 +5,13 @@ When it comes to the digital elements of Bela the pin numbering is a bit less or
 ```
 LED output pins are as follows from left to right:
 PD: 17, 18, 21, 13, 14, 11, 12, 15, 16, 19
-C++ (digitalWrite{Once}()): 6, 7, 10, 2, 3, 0, 1, 4, 5, 8
+C++ / Supercollider /Csound : 6, 7, 10, 2, 3, 0, 1, 4, 5, 8
 ```
 
 ```
 Button input pins, left to right:
 PD: 26, 25, 24, 23
-C++ (digitalRead()): 15, 14, 13, 12
+C++ / Supercollider /Csound : 15, 14, 13, 12
 ```
 
 CV IN 4 through CV IN 7 jack sockets can be configured [via jumpers](https://github.com/BelaPlatform/bela-pepper/wiki/Configuring-the-board#customisation-of-inputs) so that they are connected to digital inputs in parallel with the buttons. See pinout of buttons above.
